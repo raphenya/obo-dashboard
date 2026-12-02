@@ -3,23 +3,23 @@ base_prefixes:
 - HMDM
 - HMDMALT
 changed: true
-date: 2026-09-27 21:42:07.825044
+date: 2026-12-02 00:27:30.924026
 metrics:
   'Axioms: Breakdown of axiom types':
-    AnnotationAssertion: 1023
-    Declaration: 208
+    AnnotationAssertion: 933
+    Declaration: 190
     InverseObjectProperties: 1
-    SubClassOf: 507
-  'Axioms: Number of axioms': 1739
+    SubClassOf: 485
+  'Axioms: Number of axioms': 1609
   'Entities: % of entities reused': 100.0
   'Entities: Number of annotation properties': 17
-  'Entities: Number of classes': 244
+  'Entities: Number of classes': 232
   'Entities: Number of data properties': 0
   'Entities: Number of individuals': 0
-  'Entities: Number of object properties': 14
+  'Entities: Number of object properties': 15
   'Entities: Number of unsatisfiable classes': 0
   'Info: Breakdown of OWL class expressions used':
-    Class: 1219
+    Class: 1157
     ObjectSomeValuesFrom: 204
   'Info: Does the ontology fall under OWL 2 DL?': false
   'Info: Experimental OBO score':
@@ -35,18 +35,18 @@ metrics:
   'Info: Syntax': RDF/XML Syntax
   'Info: Usage of namespaces in axioms':
     BFO: 86
-    CHEBI: 99
+    CHEBI: 108
     DOID: 2
-    IAO: 205
+    IAO: 187
     MI: 1
     MOP: 57
     NCIT: 6
-    RO: 93
-    dc: 204
-    obo: 1084
-    oboInOwl: 558
-    rdf: 149
-    rdfs: 205
+    RO: 92
+    dc: 186
+    obo: 1014
+    oboInOwl: 513
+    rdf: 140
+    rdfs: 187
   'Info: Which ontologies use it?': []
 mirror_from: https://raw.githubusercontent.com/raphenya/hmdm-ontology/main/hmdm.owl
 namespace: hmdm
@@ -87,14 +87,14 @@ results:
     comment: Missing tracker
     status: ERROR
   ROBOT Report:
-    comment: 205 warnings, 1 info messages.
+    comment: 187 warnings, 0 info messages.
     file: robot_report
     results:
       ERROR: 0
-      INFO: 1
-      WARN: 205
+      INFO: 0
+      WARN: 187
     status: WARN
-sha256_hash: 6c09963739dab04b04853953c3f7a0a97a84c40889769a90e2b6347d1036862a
+sha256_hash: c47ba063ab139f530ba6f9d09b053498367ee15f54165d5c1fa95f599bc78287
 summary:
   comment: 7 errors
   status: ERROR
@@ -102,4 +102,4 @@ summary:
     ERROR: 7
     INFO: 1
     WARN: 1
-version: http://purl.obolibrary.org/obo/hmdm/releases/2026-09-27/hmdm.owl
+version: http://purl.obolibrary.org/obo/hmdm/releases/2026-11-18/hmdm.owl
